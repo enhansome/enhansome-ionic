@@ -19,7 +19,7 @@
             "open_issues": 495,
             "owner": "ionic-team",
             "repo": "ionic-framework",
-            "stars": 52773,
+            "stars": 52776,
             "topics": [
               "angular",
               "capacitor",
@@ -92,7 +92,7 @@
             "open_issues": 154,
             "owner": "ionic-team",
             "repo": "capacitor",
-            "stars": 17158,
+            "stars": 17160,
             "topics": [
               "android",
               "capacitor",
@@ -215,8 +215,8 @@
             "id": 420741081,
             "language": "Java",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T05:46:40Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-29T15:36:52Z",
+            "open_issues": 10,
             "owner": "Cap-go",
             "repo": "capacitor-updater",
             "stars": 891,
@@ -270,8 +270,8 @@
             "id": 442321089,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T14:23:03Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-29T15:39:01Z",
+            "open_issues": 39,
             "owner": "Cap-go",
             "repo": "capgo.app",
             "stars": 214,
@@ -296,8 +296,8 @@
             "id": 515302020,
             "language": "Java",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T15:21:44Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-29T10:05:15Z",
+            "open_issues": 7,
             "owner": "Cap-go",
             "repo": "capacitor-inappbrowser",
             "stars": 136,
@@ -521,7 +521,7 @@
             "id": 1063195756,
             "language": "Kotlin",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T16:46:03Z",
+            "last_commit": "2026-11-28T22:00:43Z",
             "open_issues": 3,
             "owner": "Cap-go",
             "repo": "capacitor-health",
@@ -529,6 +529,31 @@
             "topics": [
               "capacitor",
               "ionic",
+              "plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T19:01:11.379Z"
+        },
+        {
+          "node_type": "item",
+          "title": "capacitor-background-geolocation",
+          "description": "Capacitor plugin that sends you accurate geolocation updates, even while the app is in the background.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Capacitor plugin that sends you accurate geolocation updates, even while the app is in the background.",
+            "homepage": "https://capgo.app/docs/plugins/background-geolocation/",
+            "id": 1027630268,
+            "language": "Java",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-23T18:53:33Z",
+            "open_issues": 0,
+            "owner": "Cap-go",
+            "repo": "capacitor-background-geolocation",
+            "stars": 31,
+            "topics": [
+              "capacit",
+              "capacitor-plugin",
               "plugin"
             ]
           },
@@ -553,31 +578,6 @@
             "stars": 31,
             "topics": [
               "capacitor",
-              "capacitor-plugin",
-              "plugin"
-            ]
-          },
-          "first_seen": "2026-08-28T19:01:11.379Z"
-        },
-        {
-          "node_type": "item",
-          "title": "capacitor-background-geolocation",
-          "description": "Capacitor plugin that sends you accurate geolocation updates, even while the app is in the background.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Capacitor plugin that sends you accurate geolocation updates, even while the app is in the background.",
-            "homepage": "https://capgo.app/docs/plugins/background-geolocation/",
-            "id": 1027630268,
-            "language": "Java",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-23T18:53:33Z",
-            "open_issues": 0,
-            "owner": "Cap-go",
-            "repo": "capacitor-background-geolocation",
-            "stars": 30,
-            "topics": [
-              "capacit",
               "capacitor-plugin",
               "plugin"
             ]
@@ -760,8 +760,8 @@
             "id": 447801603,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T07:19:28Z",
-            "open_issues": 25,
+            "last_commit": "2026-11-29T07:05:49Z",
+            "open_issues": 26,
             "owner": "Cap-go",
             "repo": "capacitor-plus",
             "stars": 22,
@@ -903,8 +903,8 @@
             "id": 517331734,
             "language": "JavaScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-23T07:49:46Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T02:50:57Z",
+            "open_issues": 0,
             "owner": "Cap-go",
             "repo": "capacitor-native-market",
             "stars": 18,
@@ -957,6 +957,31 @@
             "topics": [
               "capacitor",
               "capacitor-plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T19:01:11.379Z"
+        },
+        {
+          "node_type": "item",
+          "title": "capacitor-downloader",
+          "description": "Capacitor plugin to download file in background or foreground.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Capacitor plugin to download file in background or foreground",
+            "homepage": "https://capgo.app/docs/plugins/downloader/",
+            "id": 877532922,
+            "language": "Java",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-26T10:34:15Z",
+            "open_issues": 1,
+            "owner": "Cap-go",
+            "repo": "capacitor-downloader",
+            "stars": 16,
+            "topics": [
+              "capacitor",
+              "capacitor-plugin",
+              "plugin"
             ]
           },
           "first_seen": "2026-08-28T19:01:11.379Z"
@@ -1059,31 +1084,6 @@
             "topics": [
               "capacitor",
               "ionic"
-            ]
-          },
-          "first_seen": "2026-08-28T19:01:11.379Z"
-        },
-        {
-          "node_type": "item",
-          "title": "capacitor-downloader",
-          "description": "Capacitor plugin to download file in background or foreground.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Capacitor plugin to download file in background or foreground",
-            "homepage": "https://capgo.app/docs/plugins/downloader/",
-            "id": 877532922,
-            "language": "Java",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-26T10:34:15Z",
-            "open_issues": 1,
-            "owner": "Cap-go",
-            "repo": "capacitor-downloader",
-            "stars": 15,
-            "topics": [
-              "capacitor",
-              "capacitor-plugin",
-              "plugin"
             ]
           },
           "first_seen": "2026-08-28T19:01:11.379Z"
@@ -1651,6 +1651,30 @@
         },
         {
           "node_type": "item",
+          "title": "capacitor-wifi",
+          "description": "Capacitor plugin to manage WiFi connectivity for your Capacitor app.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Capacitor plugin to manage WiFi connectivity for your Capacitor app",
+            "homepage": "https://capgo.app/docs/plugins/wifi/",
+            "id": 1099436788,
+            "language": "Java",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-25T15:54:11Z",
+            "open_issues": 0,
+            "owner": "Cap-go",
+            "repo": "capacitor-wifi",
+            "stars": 11,
+            "topics": [
+              "capacitor",
+              "capacitor-plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T19:01:11.379Z"
+        },
+        {
+          "node_type": "item",
           "title": "capacitor-youtube-player",
           "description": "Capacitor plugin player to embed YouTube player controls in Capacitor apps.",
           "children": [],
@@ -1860,30 +1884,6 @@
         },
         {
           "node_type": "item",
-          "title": "capacitor-wifi",
-          "description": "Capacitor plugin to manage WiFi connectivity for your Capacitor app.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Capacitor plugin to manage WiFi connectivity for your Capacitor app",
-            "homepage": "https://capgo.app/docs/plugins/wifi/",
-            "id": 1099436788,
-            "language": "Java",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-25T15:54:11Z",
-            "open_issues": 0,
-            "owner": "Cap-go",
-            "repo": "capacitor-wifi",
-            "stars": 10,
-            "topics": [
-              "capacitor",
-              "capacitor-plugin"
-            ]
-          },
-          "first_seen": "2026-08-28T19:01:11.379Z"
-        },
-        {
-          "node_type": "item",
           "title": "capacitor-android-age-signals",
           "description": "Capacitor plugin to use the Play Age Signals API to retrieve age-related signals for users.",
           "children": [],
@@ -1962,8 +1962,8 @@
             "id": 1117226661,
             "language": "TypeScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T15:47:14Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-28T19:26:40Z",
+            "open_issues": 0,
             "owner": "Cap-go",
             "repo": "capacitor-bluetooth-low-energy",
             "stars": 9,
@@ -2266,7 +2266,7 @@
             "id": 1111780349,
             "language": "TypeScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-10-15T14:36:29Z",
+            "last_commit": "2026-11-29T12:41:12Z",
             "open_issues": 0,
             "owner": "Cap-go",
             "repo": "electron-updater",
@@ -2362,8 +2362,8 @@
             "id": 1103184671,
             "language": "Java",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T15:29:56Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-29T13:07:26Z",
+            "open_issues": 5,
             "owner": "Cap-go",
             "repo": "capacitor-firebase",
             "stars": 6,
@@ -2782,8 +2782,8 @@
             "id": 1183759167,
             "language": "JavaScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-18T15:48:41Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T16:30:59Z",
+            "open_issues": 3,
             "owner": "Cap-go",
             "repo": "capacitor-privacy-screen",
             "stars": 4,
@@ -3467,7 +3467,7 @@
             "id": 1157860871,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:23:06Z",
+            "last_commit": "2026-11-29T01:50:53Z",
             "open_issues": 4,
             "owner": "AdrienADV",
             "repo": "capstart",
@@ -3704,7 +3704,7 @@
             "id": 109052620,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:33:44Z",
+            "last_commit": "2026-11-29T09:33:09Z",
             "open_issues": 15,
             "owner": "ionic-team",
             "repo": "starters",
@@ -4474,7 +4474,7 @@
                 "open_issues": 329,
                 "owner": "text-mask",
                 "repo": "text-mask",
-                "stars": 8196,
+                "stars": 8197,
                 "topics": [
                   "angular",
                   "ember",
@@ -5853,7 +5853,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:50:41.478Z",
+    "last_updated": "2026-11-29T15:52:55.214Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Ionic resources. Made by Capgo",
